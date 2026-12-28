@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.tomateacre.neverally",
+    "sha256_cert_fingerprints": ["41:29:64:2F:73:7C:D4:9D:C0:38:88:C4:B3:51:E2:F5:40:E4:71:12:46:3E:1B:F9:90:0D:81:3A:16:13:E0:41"]
+  }
+}]
